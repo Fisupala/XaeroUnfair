@@ -38,7 +38,3 @@ This project is licensed under the [GNU General Public License v3.0 only](LICENS
 Made by fisupala.
 
 Xaero's Minimap and Xaero's World Map belong to their respective author; this project is not affiliated with them.
-
----
-
-*Vibe-coded with [Claude](https://claude.ai) by Anthropic.*
