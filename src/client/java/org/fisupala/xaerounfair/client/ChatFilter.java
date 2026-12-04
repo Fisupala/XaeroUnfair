@@ -45,10 +45,26 @@ public final class ChatFilter {
     }
 
     public static boolean matches(String s) {
+        return containsTargetedSequence(s);
+    }
+
+    public static boolean shouldFilter(Component component, XaerounfairConfig.Profile profile) {
+        return component != null
+                && !ResetSimulator.isSimulatedMessage(component)
+                && shouldFilter(component.getString(), profile);
+    }
+
+    static boolean shouldFilter(String s, XaerounfairConfig.Profile profile) {
+        if (profile.mode() == XaerounfairConfig.Mode.SERVER_ENFORCED || s == null || s.indexOf('§') < 0) return false;
+        return containsTargetedSequence(s);
+    }
+
+    private static boolean containsTargetedSequence(String s) {
         if (s == null || s.indexOf('§') < 0) return false;
         for (String needle : NEEDLES) {
             if (s.contains(needle)) return true;
         }
         return false;
     }
+
 }
