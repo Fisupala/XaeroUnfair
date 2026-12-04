@@ -31,8 +31,6 @@ The mod recognizes only these five `§`-formatted message sequences:
 | `§x§a§e§r§o§w§m§n§e§t§h§e§r§i§s§f§a§i§r` | `xaerowmnetherisfair`: Xaero's World Map Nether instruction. |
 | `§r§e§s§e§t§x§a§e§r§o` | `resetxaero`: reset Xaero's FairPlay state. |
 
-These are message-formatting sequences, not UI color choices. The settings screen does not apply additional `§` formatting codes.
-
 ## Settings
 
 Install Mod Menu to open XaeroUnfair's settings screen from the Mods list. Settings are saved locally in `config/xaerounfair.properties`.
