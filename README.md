@@ -19,6 +19,20 @@ Releases and supported Minecraft versions are listed on the [Releases](https://g
 - Provides optional settings through Mod Menu, including per-server profiles
 - Client-side only: nothing needs to be installed on the server
 
+## Recognized message codes
+
+The mod recognizes only these five `§`-formatted message sequences:
+
+| Sequence | Meaning |
+| --- | --- |
+| `§f§a§i§r§x§a§e§r§o` | `fairxaero`: FairPlay instruction. |
+| `§x§a§e§r§o§m§m§n§e§t§h§e§r§i§s§f§a§i§r` | `xaerommnetherisfair`: Xaero's Minimap Nether instruction. |
+| `§n§o§m§i§n§i§m§a§p` | `nominimap`: turn Xaero's Minimap off. |
+| `§x§a§e§r§o§w§m§n§e§t§h§e§r§i§s§f§a§i§r` | `xaerowmnetherisfair`: Xaero's World Map Nether instruction. |
+| `§r§e§s§e§t§x§a§e§r§o` | `resetxaero`: reset Xaero's FairPlay state. |
+
+These are message-formatting sequences, not UI color choices. The settings screen does not apply additional `§` formatting codes.
+
 ## Settings
 
 Install Mod Menu to open XaeroUnfair's settings screen from the Mods list. Settings are saved locally in `config/xaerounfair.properties`.
